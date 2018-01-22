@@ -9,6 +9,7 @@ Class Slack: https://spring2018leveldesign.slack.com
 HOMEWORK GOES BELOW HERE
 ***
 
+![](http://www.worldofleveldesign.com/categories/csgo-tutorials/images/016-csgo-drawing-top-down-layout-11.jpg)
 ## week 1, due 29 Jan 2018 (Monday)
 - first, read through the GDC China 2012 layout theory talk (check Slack for the PDF)
 - next, think of an experience design goal, and then sketch two layouts, one good and one bad
