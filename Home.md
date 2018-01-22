@@ -13,6 +13,7 @@ HOMEWORK GOES BELOW HERE
 - first, read through the GDC China 2012 layout theory talk (check Slack for the PDF)
 - next, think of an experience design goal, and then sketch two layouts, one good and one bad
      - example: "goal: the player should confidently / comfortably move fast"... bad sketch: maze of corridors with heavy fog... good sketch: start at the top of a mountain, then descend downwards along a clear path
+     - imagine a standard single player 3D first person / third person game
      - the sketch can be done in photoshop etc, or you can draw on paper and take a photo of it with your phone
      - either way, submit your sketches via Slack, in the channel "#homework_week1"... we will discuss each others work on Jan 29
 
