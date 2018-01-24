@@ -17,4 +17,9 @@ HOMEWORK GOES BELOW HERE
      - imagine a standard single player 3D first person / third person game
      - the sketch can be done in photoshop etc, or you can draw on paper and take a photo of it with your phone
      - either way, submit your sketches via Slack, in the channel "#homework_week1"... we will discuss each others work on Jan 29
+- download and install Unreal Engine 4.18 at www.unrealengine.com
+     - you will need 10+ GB of space
+     - you don't need to install any of the optional modules or target platforms, unless you want to
+     - try running it once, and see if your computer dies or not
+     - we will start doing Unreal stuff next week
 
