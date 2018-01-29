@@ -16,6 +16,7 @@ HOMEWORK GOES BELOW HERE
      - add a floor plane, and start building
      - as you build, make sure to keep adding new human placeholders for every room... [FBX is available here](https://github.com/radiatoryang/spring2018_leveldesign/blob/master/SM_HumanPlaceholder.fbx)
      - when you're done, take 1-2 screenshots of your work (press F9 in the Unreal editor) and upload images to the #homework_week2 channel
+     - note: when you Play in Editor (PIE), it will use a debug player control that can fly... we will learn to make our own walking player in a week or two, don't worry yet
 
 ***
 
