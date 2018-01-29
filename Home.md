@@ -8,6 +8,16 @@ Class Slack: https://spring2018leveldesign.slack.com
 ***
 HOMEWORK GOES BELOW HERE
 ***
+## week 2, grayboxing, due Feb 5
+![](http://3.bp.blogspot.com/-r3ggD0u0ud4/UF-fX4yyc4I/AAAAAAAAAK4/huesMV0nRo0/s1600/dbrowne_greybox_beauty1.jpg)
+- first, read http://www.blog.radiator.debacle.us/2017/09/how-to-graybox-blockout-3d-video-game.html
+- then, follow the same process in Unreal... iterate on your layout sketch (or make a new sketch), and then attempt to graybox 3-5 rooms in Unreal
+     - make a new blank Unreal project with no starter content
+     - add a floor plane, and start building
+     - as you build, make sure to keep adding new human placeholders for every room... [FBX is available here](https://github.com/radiatoryang/spring2018_leveldesign/blob/master/SM_HumanPlaceholder.fbx)
+     - when you're done, take 1-2 screenshots of your work (press F9 in the Unreal editor) and upload images to the #homework_week2 channel
+
+***
 
 ## week 1, layout, due 29 Jan 2018 (Monday)
 ![](http://www.worldofleveldesign.com/categories/csgo-tutorials/images/016-csgo-drawing-top-down-layout-11.jpg)
