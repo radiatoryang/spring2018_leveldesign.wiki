@@ -13,7 +13,7 @@ HOMEWORK GOES BELOW HERE
 - first, read http://www.blog.radiator.debacle.us/2017/09/how-to-graybox-blockout-3d-video-game.html
 - then, follow the same process in Unreal... iterate on your layout sketch (or make a new sketch), and then attempt to graybox 3-5 rooms in Unreal
      - make a new blank Unreal project with no starter content
-     - add a floor plane, and start building
+     - add a floor plane, and start building... but do NOT use BSP / "Geometry" in UE4, it's slow and difficult to work with, and rarely used by most UE4 devs... instead, use the basic Cube / Sphere / etc. static mesh shapes
      - as you build, make sure to keep adding new human placeholders for every room... [FBX is available here](https://github.com/radiatoryang/spring2018_leveldesign/blob/master/SM_HumanPlaceholder.fbx)
      - when you're done, take 1-2 screenshots of your work (press F9 in the Unreal editor) and upload images to the #homework_week2 channel
      - note: when you Play in Editor (PIE), it will use a debug player control that can fly... we will learn to make our own walking player in a week or two, don't worry yet
