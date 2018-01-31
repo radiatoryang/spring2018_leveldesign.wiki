@@ -8,7 +8,7 @@ Class Slack: https://spring2018leveldesign.slack.com
 ***
 HOMEWORK GOES BELOW HERE
 ***
-## week 2, grayboxing, due Feb 5
+## week 2, grayboxing and intro to Unreal, due Feb 5
 ![](http://3.bp.blogspot.com/-r3ggD0u0ud4/UF-fX4yyc4I/AAAAAAAAAK4/huesMV0nRo0/s1600/dbrowne_greybox_beauty1.jpg)
 - first, read http://www.blog.radiator.debacle.us/2017/09/how-to-graybox-blockout-3d-video-game.html for an overview of the whole process, and how it would fit into a level design workflow
 - then, follow the same process in Unreal... iterate on your layout sketch (or make a new sketch), and then attempt to graybox 3-5 rooms or areas in Unreal
@@ -16,7 +16,8 @@ HOMEWORK GOES BELOW HERE
      - add a floor plane, and start building... but do NOT use BSP / "Geometry" in UE4, it's slow and difficult to work with, and rarely used by most UE4 devs... instead, use the basic Cube / Sphere / etc. static mesh shapes
      - as you build, make sure to keep adding new human placeholders for every room... [FBX is available here](https://github.com/radiatoryang/spring2018_leveldesign/blob/master/SM_HumanPlaceholder.fbx)
      - when you're done, take 1-2 screenshots of your work (press F9 in the Unreal editor) and upload images to the #homework_week2 channel
-     - note: when you Play in Editor (PIE), it will use a debug player control that can fly... we will learn to make our own walking player in a week or two, don't worry yet
+     - note: when you Play in Editor (PIE), it will use a debug player control that can fly, unless you do the lab below...
+- complete the "how to make a first person controller in Blueprint" lab handout from class (9 pages)
 
 ***
 
