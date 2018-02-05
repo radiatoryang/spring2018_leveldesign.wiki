@@ -8,6 +8,20 @@ Class Slack: https://spring2018leveldesign.slack.com
 ***
 HOMEWORK GOES BELOW HERE
 ***
+
+## week 3, pacing / gameplay, due Feb 12
+![](http://www.worldofleveldesign.com/categories/wold-members-tutorials/peteellis/images/pacing-gameplay-beats-part1-02-large.jpg)
+- read: GDC 2012, on Pacing (see PDF in Slack)
+- in lab: sketch a NEW level with item placement, show me for approval before grayboxing it
+	- must be a short 3-5 minute linear-ish first person level about collecting things
+	- design 2 distinct areas that vary the pacing, using layout / item placement (see the reading)
+	- place at least 30 things to collect
+	- your sketch must have a critical path + collectible item locations + a pacing graph (see the reading)
+- graybox it in UE4, iterate / test, and be ready to demo it in-class next week
+- submit 3 images for documentation: 1 image of your sketch, and 2 images of your graybox rooms (and items) with critical path drawn on the top (use photoshop or mspaint to draw over an editor screenshot)
+
+***
+
 ## week 2, grayboxing and intro to Unreal, due Feb 5
 ![](http://3.bp.blogspot.com/-r3ggD0u0ud4/UF-fX4yyc4I/AAAAAAAAAK4/huesMV0nRo0/s1600/dbrowne_greybox_beauty1.jpg)
 - first, read http://www.blog.radiator.debacle.us/2017/09/how-to-graybox-blockout-3d-video-game.html for an overview of the whole process, and how it would fit into a level design workflow
