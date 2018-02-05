@@ -18,7 +18,7 @@ HOMEWORK GOES BELOW HERE
 	- place at least 30 things to collect
 	- your sketch must have a critical path + collectible item locations + a pacing graph (see the reading)
 - graybox it in UE4, iterate / test, and be ready to demo it in-class next week
-- submit 3 images for documentation: 1 image of your sketch, and 2 images of your graybox rooms (and items) with critical path drawn on the top (use photoshop or mspaint to draw over an editor screenshot)
+- submit 3 images for documentation: 1 image of your complete sketch, and 2 images of your graybox rooms (and items) with critical path drawn on the top (use photoshop or MSpaint to draw over an editor screenshot)
 
 ***
 
