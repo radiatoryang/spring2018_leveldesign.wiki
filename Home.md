@@ -13,7 +13,7 @@ HOMEWORK GOES BELOW HERE
 ![](http://www.worldofleveldesign.com/categories/wold-members-tutorials/peteellis/images/pacing-gameplay-beats-part1-02-large.jpg)
 - read: GDC 2012, on Pacing (see PDF in Slack) ... if you don't remember the "White Forest Inn" part in Half-Life 2: Episode Two, you might want to watch [this 5 min let's play](https://www.youtube.com/watch?v=p5cyIu01YF4)
 - optional: read this [Uncharted 2 pacing analysis](http://www.worldofleveldesign.com/categories/wold-members-tutorials/peteellis/level-design-pacing-gameplay-beats-part3.php)
-- in lab: sketch a NEW level with item placement, show me for approval before grayboxing it
+- in lab: sketch a NEW level with item placement
 	- must be a short 3-5 minute linear-ish first person level about collecting things
 	- design 2 distinct areas that vary the pacing, using layout / item placement (see the reading)
 	- place at least 30 things to collect
