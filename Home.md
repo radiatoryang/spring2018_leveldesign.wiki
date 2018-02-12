@@ -12,7 +12,7 @@ HOMEWORK GOES BELOW HERE
 prototype and iterate a short 5-10 minute first person single player experience adapted from a real world location... basic required design spec:
 - 1+ core mechanic prototyped in BP (walking sim, flying, swimming, jumping, collecting, listening, shooting, sneaking?)
 - 2+ different gates / obstacles (that opens with a button, or entering a trigger, or find a key, etc)
-- 3+ distinct areas or rooms
+- 5+ distinct areas or rooms
 - 1+ scripted encounter in BP (something must happen in the game world, a scripted sequence?... a door doesn't count)
 - using external Unreal assets or starter content is banned until after midterms
 
