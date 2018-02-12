@@ -16,7 +16,8 @@ prototype and iterate a short 5-10 minute first person single player experience 
 - 1+ scripted encounter in BP (something must happen in the game world, a scripted sequence?... a door doesn't count)
 - using external Unreal assets or starter content is banned until after midterms
 
-### milestone 1: sketch + in-class 5 min pitch presentation, due Feb 21 (no school on Feb 19)
+### week 4, milestone 1: sketch + in-class 5 min pitch presentation, due Feb 21 (no school on Feb 19)
+- read the Francis Ching PDF excerpt (see Slack), then make a short 5 min pitch deck for your midterm...
 - slide 1: what will be the core mechanic(s)? what is your player experience goal for this project?
 - slide 2: select a real-world location and study the layout; what is interesting about it? why this place?
 - slide 3: sketch 6 parti thumbnails that adapt the location's shape / floorplan (see examples)
@@ -24,19 +25,19 @@ prototype and iterate a short 5-10 minute first person single player experience 
 - slide 5: which core design pattern are you using, and why? (corridor? hub?) what are pros and cons?
 - upload your slide deck PDF to the Slack channel; we will do in-class presentations, strict timing of 1 minute per slide
 
-### milestone 2: graybox blockout, due Feb 26
+### week 5, milestone 2: graybox blockout, due Feb 26
 <!--- graybox the entire level... if it takes a long time, simplify areas
 - try to prototype your core mechanic in BP and have one functional instance in your level
 - slack: submit a screenshot of your BP graph, as well as an overview screenshot of your graybox with critical path
 - be ready to test in-class on Feb 26 / 28-->
 
-### milestone 3: iterate, get to alpha status, due March 5
+### week 6, milestone 3: iterate, get to alpha status, due March 5
 <!--- adjust your graybox and/or critical path; you MUST make a substantial change or improvement
 - finish all core BP work; if you can't get it working, cut it and simplify it
 - slack: submit a screenshot of your BP graph, as well as an overview screenshot of your graybox with critical path
 - be ready to test in-class on March 5 / 7-->
 
-### milestone 4: finish midterm deliverable materials, due March 12
+### week 7, milestone 4: finish midterm deliverable materials, due March 12
 <!--- slide 1: summarize project concept and goals
 - slide 2: show all initial sketches (milestone 1), summarize initial thinking
 - slide 3: show initial graybox layout (milestone 2), explain changes and playtest results
