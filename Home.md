@@ -22,7 +22,7 @@ prototype and iterate a short 5-10 minute first person single player experience 
 - slide 2: select a real-world location and study the layout; what is interesting about it? why this place?
 - slide 3: sketch 6 parti thumbnails that adapt the location's shape / floorplan (see examples)
 - slide 4: choose 1 parti and expand it into a layout, draw critical path and label gameplay elements
-- slide 5: which core design pattern are you using, and why? (corridor? hub?) what are pros and cons?
+- slide 5: which core design pattern(s) are you using and why? (see week 1 reading, e.g. corridor? pass-through-and-return? hub?)
 - upload your slide deck PDF to the Slack channel; we will do in-class presentations, strict timing of 1 minute per slide
 
 ### week 5, milestone 2: graybox blockout, due Feb 26
