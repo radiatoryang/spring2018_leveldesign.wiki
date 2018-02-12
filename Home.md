@@ -9,7 +9,7 @@ Class Slack: https://spring2018leveldesign.slack.com
 HOMEWORK GOES BELOW HERE
 ***
 ## MIDTERM PROJECT
-prototype and iterate a short 5-10 minute first person single player experience adapted from a real world location
+prototype and iterate a short 5-10 minute first person single player experience adapted from a real world location... basic required design spec:
 - 1+ core mechanic prototyped in BP (walking sim, flying, swimming, jumping, collecting, listening, shooting, sneaking?)
 - 2+ different gates / obstacles (that opens with a button, or entering a trigger, or find a key, etc)
 - 3+ distinct areas or rooms
