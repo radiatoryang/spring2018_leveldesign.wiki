@@ -16,14 +16,16 @@ prototype and iterate a short 5-10 minute first person single player experience 
 - 1+ scripted encounter in BP (something must happen in the game world, a scripted sequence?... a door doesn't count)
 - using external Unreal assets or starter content is banned until after midterms
 
+<img src="https://i.pinimg.com/736x/56/22/2b/56222b8c8f142f0b744927469c2debfb--library-architecture-architecture-diagrams.jpg" align=left width=256 />
+
 ### week 4, milestone 1: sketch + in-class 5 min pitch presentation, due Feb 21 (no school on Feb 19)
-- read the Francis Ching PDF excerpt (see Slack), then make a short 5 min pitch deck for your midterm...
+- **read the Francis Ching PDF excerpt (see Slack), then make a short 5 min pitch deck for your midterm...**
 - slide 1: what will be the core mechanic(s)? what is your player experience goal for this project?
 - slide 2: select a real-world location and study the layout; what is interesting about it? why this place?
 - slide 3: sketch 6 parti thumbnails that adapt the location's shape / floorplan (see examples)
 - slide 4: choose 1 parti and expand it into a layout, draw critical path and label gameplay elements
 - slide 5: which core design pattern(s) are you using and why? (see week 1 reading, e.g. corridor? pass-through-and-return? hub?)
-- upload your slide deck PDF to the Slack channel; we will do in-class presentations on Feb 21, strict timing of 1 minute per slide
+- **upload your slide deck PDF to the Slack channel; we will do in-class presentations on Feb 21, strict timing of 1 min max per slide**
 
 ### week 5, milestone 2: graybox blockout, due Feb 26
 <!--- graybox the entire level... if it takes a long time, simplify areas
