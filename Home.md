@@ -16,6 +16,12 @@ prototype and iterate a short 5-10 minute first person single player experience 
 - 1+ scripted encounter in BP (something must happen in the game world, a scripted sequence?... a door doesn't count)
 - using external Unreal assets or starter content is banned until after midterms
 
+### week 5, milestone 2: graybox blockout, due Feb 26
+- try to graybox the **entire level**... if it takes a long time, cut extra rooms or simplify areas
+- try to prototype your core mechanic in BP and have one functional instance in your level
+- slack: submit a screenshot of your work-in-progress BP graph, as well as an overview screenshot of your graybox with critical path
+- be ready to test in-class with classmates on Feb 28
+
 <img src="https://i.pinimg.com/736x/56/22/2b/56222b8c8f142f0b744927469c2debfb--library-architecture-architecture-diagrams.jpg" align=left width=256 />
 
 ### week 4, milestone 1: sketch + in-class 5 min pitch presentation, due Feb 21 (no school on Feb 19)
@@ -26,12 +32,6 @@ prototype and iterate a short 5-10 minute first person single player experience 
 - slide 4: choose 1 parti and expand it into a layout, draw critical path and label gameplay elements
 - slide 5: which core design pattern(s) are you using and why? (see week 1 reading, e.g. corridor? pass-through-and-return? hub?)
 - **upload your slide deck PDF to the Slack channel; we will do in-class presentations on Feb 21, strict timing of 1 min max per slide**
-
-### week 5, milestone 2: graybox blockout, due Feb 26
-<!--- graybox the entire level... if it takes a long time, simplify areas
-- try to prototype your core mechanic in BP and have one functional instance in your level
-- slack: submit a screenshot of your BP graph, as well as an overview screenshot of your graybox with critical path
-- be ready to test in-class on Feb 26 / 28-->
 
 ### week 6, milestone 3: iterate, get to alpha status, due March 5
 <!--- adjust your graybox and/or critical path; you MUST make a substantial change or improvement
