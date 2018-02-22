@@ -1,10 +1,5 @@
 Class Slack: https://spring2018leveldesign.slack.com
 
-- we will use this to communicate instead of e-mail
-- click the "signup" link at the bottom of the page, use your @nyu.edu email address
-- use your preferred first name / last name
-- highly recommended to get the Windows / OSX desktop app: https://slack.com/downloads/
-
 ***
 HOMEWORK GOES BELOW HERE
 ***
@@ -21,6 +16,8 @@ prototype and iterate a short 5-10 minute first person single player experience 
 - try to prototype your core mechanic in BP and have one functional instance in your level
 - slack: submit a screenshot of your work-in-progress BP graph, as well as an overview screenshot of your graybox with critical path
 - be ready to test in-class with classmates on Feb 28
+
+***
 
 <img src="https://i.pinimg.com/736x/56/22/2b/56222b8c8f142f0b744927469c2debfb--library-architecture-architecture-diagrams.jpg" align=left width=256 />
 
