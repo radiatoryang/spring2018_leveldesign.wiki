@@ -21,16 +21,16 @@ prototype and iterate a short 5-10 minute first person single player experience 
 -->
 
 ### week 7, milestone 4: documentation of gameplay-complete graybox, midterm deliverable due March 12 @ 11:59 PM EST (Monday)
-- **record a gameplay demo video of your level, with designer commentary** (10 minutes max)
-     - designer commentary: record yourself talking about the level as you play it, give us a tour that helps us understand the level
-           - what is the experience design goal and core interaction? why?
-           - as you worked on it, how did the level change?
-           - what aspects of the real-world location did you adapt? why?
-           - what was the playtester feedback, and how did you respond to it?
-     - if you don't trust yourself to improvise sounding smart, then consider rehearsing / writing a short script or outline to follow
-     - if you can do video stuff, you can edit it / dub-in audio commentary after you record
-     - if you don't know how to record videos of your games, then google "obs tutorial", but basically: (1) [download and install OBS](https://obsproject.com/), (2) in OBS, create a Window Source and select the Unreal Editor window, (3) click "Start Recording" and play and talk, (4) find the video file somewhere on your computer ([there are extra steps to record desktop audio on a Mac](https://lofi-gaming.org.uk/blog/2016/09/17/capture-mac-desktop-audio-obs/) )
-- **upload the video file and link me to it**... recommended: upload to YouTube (unlisted is OK) / Vimeo (passworded is OK) and then post the link in Slack #midterm... or you can upload directly to Slack too I guess, but sometimes that breaks the video
+**record a gameplay demo video of your level, with designer commentary** (10 minutes max)
+* designer commentary: record yourself talking about the level as you play it, give us a tour that helps us understand the level
+    * what is the experience design goal and core interaction? why?
+    * what aspects of the real-world location did you adapt? why?
+    * what was the playtester feedback, and how did you respond to it?
+    * as you worked on it, how did the level change?
+* if you don't trust yourself to improvise sounding smart, then consider rehearsing / writing a short script or outline to follow
+* if you can do video stuff, you can edit it / dub-in audio commentary after you record
+* if you don't know how to record videos of your games, then google "obs tutorial", but basically: (1) [download and install OBS](https://obsproject.com/), (2) in OBS, create a Window Source and select the Unreal Editor window, (3) click "Start Recording" and play and talk, (4) find the video file somewhere on your computer ([there are extra steps to record desktop audio on a Mac](https://lofi-gaming.org.uk/blog/2016/09/17/capture-mac-desktop-audio-obs/) )
+* **upload the video file and link me to it**... recommended: upload to YouTube (unlisted is OK) / Vimeo (passworded is OK) and then post the link in Slack #midterm... or you can upload directly to Slack too I guess, but sometimes that breaks the video
 
 ***
 
