@@ -21,7 +21,7 @@ prototype and iterate a short 5-10 minute first person single player experience 
 -->
 
 ### week 7, milestone 4: documentation of gameplay-complete graybox, midterm deliverable due March 12 @ 11:59 PM EST (Monday)
-**record a gameplay demo video of your level (10 minutes max) with designer commentary** (10 minutes max)
+**record a gameplay demo video of your level (10 minutes max) with designer commentary**
 * designer commentary: record yourself talking about the level as you play it, give us a tour that helps us understand the level
     * what is the experience design goal and core interaction? why?
     * what aspects of the real-world location did you adapt? why?
