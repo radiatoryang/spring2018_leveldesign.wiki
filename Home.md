@@ -30,7 +30,7 @@ prototype and iterate a short 5-10 minute first person single player experience 
 * if you don't trust yourself to improvise sounding smart, then consider rehearsing / writing a short script or outline to follow
 * if you can do video stuff, you can edit it / dub-in audio commentary after you record
 * if you don't know how to record videos of your games, then google "obs tutorial", but basically: (1) [download and install OBS](https://obsproject.com/), (2) in OBS, create a Window Source and select the Unreal Editor window, (3) click "Start Recording" and play and talk, (4) find the video file somewhere on your computer ([there are extra steps to record desktop audio on a Mac](https://lofi-gaming.org.uk/blog/2016/09/17/capture-mac-desktop-audio-obs/) )
-* **upload the video file and link me to it**... recommended: upload to YouTube (unlisted is OK) / Vimeo (passworded is OK) and then post the link in Slack #midterm... or you can upload directly to Slack too I guess, but sometimes that breaks the video
+* **upload the video file and link me to it**... recommended: upload to YouTube (unlisted is OK) / Vimeo (passworded is OK) and then **post the link in Slack #midterm**... or you can upload directly to Slack too I guess, but sometimes that breaks the video
 
 ***
 
