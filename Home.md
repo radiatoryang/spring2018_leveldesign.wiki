@@ -11,6 +11,16 @@ prototype and iterate a short 5-10 minute first person single player experience 
 - 1+ scripted encounter in BP (something must happen in the game world, a scripted sequence?... a door doesn't count)
 - using external Unreal assets or starter content is banned until after midterms
 
+### week 7, milestone 4: finish midterm deliverable materials, due March 12 @ 11:59 PM EST (Monday)
+**create a project page on itch.io with:**
+- **2 paragraphs:** (1) basic description of project, what the player does; (2) summarize your iterations and design process, what did your playtesters say, what problems did you have and how did you fix it?
+- **1 layout drawing or level overview screenshot** with annotations (either draw or number/label/legend the critical path)
+- cook/package your project into a **Windows build .ZIP** (don't forget to set a default map! see [instructions](https://docs.unrealengine.com/latest/INT/Engine/Basics/Projects/Packaging/) ) and upload the ZIP file to itch (optional but recommended: also package a MAC OSX build)
+- **record a gameplay demo video of your level** (10 minutes max), upload to YouTube or Vimeo and link to it on the itch page (unlisted videos are ok to embed on an itch page)
+
+when you're done, **post a link to your itch.io page on Slack #midterm** (can be private or password protected if you want)
+(note: if you choose to continue this project for your final project, you would use this same page for your final deliverable so that we can see your process)
+
 ### week 6, milestone 3: iterate, get to alpha status, due March 5
 - adjust your graybox and/or critical path; you MUST make a substantial change or improvement!!! no level is perfect, ok
 - finish all core BP work; if you can't get it working, cut it and simplify it
@@ -37,15 +47,6 @@ prototype and iterate a short 5-10 minute first person single player experience 
 - slide 4: choose 1 parti and expand it into a layout, draw critical path and label gameplay elements
 - slide 5: which core design pattern(s) are you using and why? (see week 1 reading, e.g. corridor? pass-through-and-return? hub?)
 - **upload your slide deck PDF to the Slack channel; we will do in-class presentations on Feb 21, strict timing of 1 min max per slide**
-
-### week 7, milestone 4: finish midterm deliverable materials, due March 12
-<!--- slide 1: summarize project concept and goals
-- slide 2: show all initial sketches (milestone 1), summarize initial thinking
-- slide 3: show initial graybox layout (milestone 2), explain changes and playtest results
-- slide 4: show iterated graybox layout (milestone 3), explain changes and playtest results
-- slide 5: show final graybox layout (milestone 4), explain changes and playtest results
-- record a demo video of your level (10 minutes max)
-- upload the video to YouTube or Vimeo (unlisted / passworded is ok)-->
 
 ***
 
