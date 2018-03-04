@@ -22,8 +22,10 @@ prototype and iterate a short 5-10 minute first person single player experience 
 
 ### week 7, milestone 4: documentation of gameplay-complete graybox, midterm deliverable due March 12 @ 11:59 PM EST (Monday)
 - **record a gameplay demo video of your level, with designer commentary** (10 minutes max)
-     - if you don't know how to record videos of your games, you can google "obs tutorial", but basically: (1) download and install OBS, (2) in OBS, create a Window Source and select the Unreal Editor window, (3) click "Start Recording", (4) find the video file somewhere on your computer
-- **upload the video file**... recommended: upload to YouTube (unlisted is OK) / Vimeo (passworded is OK) and then post the link in Slack #midterm... or you can upload directly to Slack too I guess
+     - if you don't trust yourself to sound smart, then consider rehearsing / writing a short script or outline to follow
+     - if you know how to do video stuff, you can dub-in audio commentary after you record
+     - if you don't know how to record videos of your games, you can google "obs tutorial", but basically: (1) download and install OBS, (2) in OBS, create a Window Source and select the Unreal Editor window, (3) click "Start Recording", (4) find the video file somewhere on your computer ([there are extra steps to record desktop audio on a Mac](https://lofi-gaming.org.uk/blog/2016/09/17/capture-mac-desktop-audio-obs/) )
+- **upload the video file and link me to it**... recommended: upload to YouTube (unlisted is OK) / Vimeo (passworded is OK) and then post the link in Slack #midterm... or you can upload directly to Slack too I guess
 
 ***
 
