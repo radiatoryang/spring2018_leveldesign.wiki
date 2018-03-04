@@ -3,6 +3,8 @@ Class Slack: https://spring2018leveldesign.slack.com
 ***
 HOMEWORK GOES BELOW HERE
 ***
+### NO CLASS, MARCH 12-16 (spring break)... NO CLASS, MARCH 19-23 (gdc)
+
 ## MIDTERM PROJECT
 prototype and iterate a short 5-10 minute first person single player experience adapted from a real world location... basic required design spec:
 - 1+ core mechanic prototyped in BP (walking sim, flying, swimming, jumping, collecting, listening, shooting, sneaking?)
