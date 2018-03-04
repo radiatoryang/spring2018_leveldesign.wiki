@@ -11,6 +11,8 @@ prototype and iterate a short 5-10 minute first person single player experience 
 - 1+ scripted encounter in BP (something must happen in the game world, a scripted sequence?... a door doesn't count)
 - using external Unreal assets or starter content is banned until after midterms
 
+***
+
 ### week 7, milestone 4: gameplay-complete graybox, midterm deliverable due March 12 @ 11:59 PM EST (Monday)
 **create a project page on itch.io with:**
 - **2 paragraph itch page description:** (1) basic description of project, player experience goals, what the player does here; (2) summarize your iterations and design process, what did your playtesters say, what problems did you have and how did you fix it?
@@ -22,6 +24,8 @@ prototype and iterate a short 5-10 minute first person single player experience 
 _(GRADING: you will be graded mainly on your documentation (description, level overview drawing, and video) because that is what an employer or festival would focus on? the build is for when they have additional questions)_
 
 when you're done, **post a link to your itch.io page on Slack #midterm** (can be private or password protected if you want) _(note: if you choose to continue this project for your final project, you would just update this same page for your final deliverable so that we can see your design process)_
+
+***
 
 ### week 6, milestone 3: iterate, get to alpha status, due March 5
 - adjust your graybox and/or critical path; you MUST make a substantial change or improvement!!! no level is perfect, ok
