@@ -4,11 +4,11 @@ Class Slack: https://spring2018leveldesign.slack.com
 HOMEWORK GOES BELOW HERE
 ***
 
-## FINAL PROJECT: finish and art pass a 3D level
-- option A: capstone / thesis
-- option B: your own level design midterm
-- option C: collaborate on someone's final project
-- no matter what, each student must model at least 1 prop and 1 architectural model in Maya, with substantial detail and complexity; you must spend at least 2 hours on each; it's OK if it looks bad in the end, but if it looks like you made it in 15 minutes then you're getting a bad grade
+## FINAL PROJECT: art pass and finish a 3D level, and make it portfolio ready
+- option A: artpass a 3D world in your capstone / thesis
+- option B: artpass your own level design midterm
+- option C: collaborate on someone else's final project
+- no matter what, each student must model at least 1 prop and 1 architectural model in Maya, with substantial detail and complexity; you must spend at least 2 hours on each asset; it's OK if it looks bad in the end, but if it looks like you spent only 15-30 minutes then you're getting a bad grade
 
 ### week 9 homework, due April 2
 
