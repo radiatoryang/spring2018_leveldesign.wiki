@@ -12,6 +12,8 @@ HOMEWORK GOES BELOW HERE
 
 ### week 9 homework, due April 2
 
+download and install Maya 2016 or newer (I'll be using Maya 2018) for a quick "intro to Maya" primer on Wednesday (March 28)
+
 watch GDC 2016 Architecture in Level Design by Claire Hosking (22 min) https://www.youtube.com/watch?v=XW7KvppTspc and be ready to discuss next week in class
 
 make an art pass plan for final project (if group project, make one plan together)
