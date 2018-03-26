@@ -3,6 +3,28 @@ Class Slack: https://spring2018leveldesign.slack.com
 ***
 HOMEWORK GOES BELOW HERE
 ***
+
+## FINAL PROJECT: finish and art pass a 3D level
+- option A: capstone / thesis
+- option B: your own level design midterm
+- option C: collaborate on someone's final project
+- no matter what, each student must model at least 1 prop and 1 architectural model in Maya, with substantial detail and complexity; you must spend at least 2 hours on each; it's OK if it looks bad in the end, but if it looks like you made it in 15 minutes then you're getting a bad grade
+
+### week 9 homework, due April 2
+
+watch GDC 2016 Architecture in Level Design by Claire Hosking (22 min) https://www.youtube.com/watch?v=XW7KvppTspc
+
+make an art pass plan for final project (if group project, make one plan together)
+- this will consist of **3 large JPGs** (3K+ pixels width / height) and **1 text document**
+- **JPG 1: moodboard of 40+ images...** include reference of real-world location, evocative concept art, related objects or props (e.g. a rock? what kind of rock?... a tree? what kind of tree? etc)
+- **JPG 2: breakdown architectural photo or concept art** into modules and props... outline shapes, tiling patterns, unique props
+- **JPG 3: paintover a graybox screenshot, include before / after in same JPG**... if you don't know how to paint, just do your best, it's fine
+- **text document: asset list** with every prop and asset you'll need, be very thorough... list every wall, door, light fixture, chair, rock, tree, etc., and reference for each item should be in the moodboard somewhere (eg. if you want a door, the door should be somewhere in the moodboard)
+
+***
+
+***
+
 ### NO CLASS, MARCH 12-16 (spring break)... NO CLASS, MARCH 19-23 (gdc)
 
 ## MIDTERM PROJECT
