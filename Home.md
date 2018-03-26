@@ -12,7 +12,7 @@ HOMEWORK GOES BELOW HERE
 
 ### week 9 homework, due April 2
 
-watch GDC 2016 Architecture in Level Design by Claire Hosking (22 min) https://www.youtube.com/watch?v=XW7KvppTspc
+watch GDC 2016 Architecture in Level Design by Claire Hosking (22 min) https://www.youtube.com/watch?v=XW7KvppTspc and be ready to discuss next week in class
 
 make an art pass plan for final project (if group project, make one plan together)
 - this will consist of **3 large JPGs** (3K+ pixels width / height) and **1 text document**
