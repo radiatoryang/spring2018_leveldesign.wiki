@@ -15,11 +15,10 @@ HOMEWORK GOES BELOW HERE
 watch GDC 2016 Architecture in Level Design by Claire Hosking (22 min) https://www.youtube.com/watch?v=XW7KvppTspc and be ready to discuss next week in class
 
 make an art pass plan for final project (if group project, make one plan together)
-- this will consist of **4 large JPGs** (3K+ pixels width / height)
+- this will consist of **3 large JPGs** (3K+ pixels width / height)
 - **JPG 1: MOODBOARD of 20+ images...** include reference of real-world location, evocative concept art, color palettes, lighting references, movie stills, etc [example: MOODBOARD](http://i.imgur.com/JkvL6Zl.png) [example2: MOODBOARD](https://us.v-cdn.net/5021068/uploads/editor/q1/1pq0t85k9ec3.jpg)
 - **JPG 2: STUDY architectural photo or concept art** into modules and props... outline shapes, tiling patterns, modular props, unique props [example: STUDY](http://www.chrisalbeluhn.com/Building_Layout_Guideline_Tutorial.html) [example2: STUDY2](http://i.imgur.com/4dgwQ0J.png)
-- **JPG 3: PAINTOVER a graybox screenshot, include before / after in same JPG**... if you don't know how to paint, just do your best, it's fine
-- **JPG 4: ASSET LIST** with every prop and asset you'll want to make, be very thorough... list every wall, door, light fixture, chair, rock, tree, etc., and reference for each item should be included somewhere (eg. if you want a door, you need a picture of the door) [example: Asset List](http://i.imgur.com/hLDC7au.png)
+- **JPG 3: ASSET LIST** with every prop and asset you'll want to make, be very thorough... list every wall, door, light fixture, chair, rock, tree, etc., and reference for each item should be included somewhere (eg. if you want a door, you need a picture of the door) [example: Asset List](http://i.imgur.com/hLDC7au.png)
 
 ***
 
