@@ -16,10 +16,10 @@ watch GDC 2016 Architecture in Level Design by Claire Hosking (22 min) https://w
 
 make an art pass plan for final project (if group project, make one plan together)
 - this will consist of **3 large JPGs** (3K+ pixels width / height) and **1 text document**
-- **JPG 1: moodboard of 40+ images...** include reference of real-world location, evocative concept art, related objects or props (e.g. a rock? what kind of rock?... a tree? what kind of tree? etc)
-- **JPG 2: breakdown architectural photo or concept art** into modules and props... outline shapes, tiling patterns, unique props
-- **JPG 3: paintover a graybox screenshot, include before / after in same JPG**... if you don't know how to paint, just do your best, it's fine
-- **text document: asset list** with every prop and asset you'll need, be very thorough... list every wall, door, light fixture, chair, rock, tree, etc., and reference for each item should be in the moodboard somewhere (eg. if you want a door, the door should be somewhere in the moodboard)
+- **JPG 1: MOODBOARD/REFERENCE of 40+ images...** include reference of real-world location, evocative concept art, related objects or props (e.g. a rock? what kind of rock?... a tree? what kind of tree? etc)
+- **JPG 2: STUDY architectural photo or concept art** into modules and props... outline shapes, tiling patterns, unique props
+- **JPG 3: PAINTOVER a graybox screenshot, include before / after in same JPG**... if you don't know how to paint, just do your best, it's fine
+- **text document: ASSET LIST** with every prop and asset you'll need, be very thorough... list every wall, door, light fixture, chair, rock, tree, etc., and reference for each item should be in the moodboard somewhere (eg. if you want a door, the door should be somewhere in the moodboard)
 
 ***
 
