@@ -19,7 +19,7 @@ for final project, model a **hero prop** (unique gameplay-critical setpiece obje
 - make sure you model ON THE GRID / get the scale right... do test-exports to UE4 to make sure it looks OK
 - spend at least 2-3 hours in Maya, google a tutorial if you're doing something complicated... **just do your best, even if you're not an """artist"""**
 - modular pieces should be more detailed than a cube: I should be able to guess what it's made of / what kind of architecture it is, just from the shape and surface details
-- in Slack #homework_week10, upload 2 screenshots from Maya: (1) untextured hero prop model, (2) untextured modular kit
+- in Slack #homework_week10, upload 2 screenshots from Maya: (1) untextured hero prop model, (2) untextured modular kit... MAKE SURE WIREFRAME OVERLAY IS ON!
 
 ***
 
