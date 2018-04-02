@@ -15,6 +15,7 @@ HOMEWORK GOES BELOW HERE
 read/watch “Modular Level Design of Fallout 4” (GDC 2016) PDF slides: https://www.slideshare.net/JoelBurgess/gdc-2016-modular-level-design-of-fallout-4 // talk video: http://gdcvault.com/play/1023202/-Fallout-4-s-Modular
 
 for final project, model a **hero prop** (unique gameplay-critical setpiece object / landmark) and model a **modular kit**  (1 floor, 1 wall, 1 ceiling)
+- **USE THE ART PASS PLANNING / REFERENCE RESEARCH YOU ALREADY DID**
 - make sure you model ON THE GRID / get the scale right... do test-exports to UE4 to make sure it looks OK
 - spend at least 2-3 hours in Maya, google a tutorial if you're doing something complicated... **just do your best, even if you're not an """artist"""**
 - modular pieces should be more detailed than a cube: I should be able to guess what it's made of / what kind of architecture it is, just from the shape and surface details
