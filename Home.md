@@ -10,6 +10,15 @@ HOMEWORK GOES BELOW HERE
 - option C: collaborate on someone else's final project
 - no matter what, each student must make 1 "hero prop" and 1 architectural model in Maya, with substantial detail and complexity; you must spend at least 2 hours on each asset; it's OK if it looks bad in the end, but if it looks like you spent only 15-30 minutes then you're getting a bad grade
 
+***
+
+## week 11 homework, due April 16
+
+- for Wednesday, April 11: MAKE SURE YOU HAVE SUBSTANCE DESIGNER DOWNLOADED / INSTALLED\
+
+***
+***
+
 ## week 10 homework, due April 9
 
 read/watch “Modular Level Design of Fallout 4” (GDC 2016) PDF slides: https://www.slideshare.net/JoelBurgess/gdc-2016-modular-level-design-of-fallout-4 // talk video: http://gdcvault.com/play/1023202/-Fallout-4-s-Modular
