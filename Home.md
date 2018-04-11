@@ -14,7 +14,16 @@ HOMEWORK GOES BELOW HERE
 
 ## week 11 homework, due April 16
 
-- for Wednesday, April 11: MAKE SURE YOU HAVE SUBSTANCE DESIGNER DOWNLOADED / INSTALLED\
+- continue with your artpass, continue re-meshing and adding models
+- read 3 articles on env texturing!
+     - https://www.gametextures.com/the-anatomy-of-a-texture/
+     - https://environmentart.wordpress.com/2016/06/13/texturing-values-for-environments-part-1/
+     - https://environmentart.wordpress.com/2016/06/25/texturing-values-for-environments-part-2/
+- modify / create at least 1 Substance for your level; **in Slack #homework_week11 upload 2 images, (a) 1 screenshot from Substance Designer and (b) 1 screenshot of your substance in UE4 / Unity**
+     - remember: use Blend node, use Levels node!
+     - there are built-in substances like Brick, Dirt, etc. in the Substance Designer "Library" tab
+     - for Unity: you can publish the .SBSAR file in your /Assets/ folder
+     - for Unreal: you need to get a separate Substance plugin... or you can export the textures manually (in Substance Designer > Explorer > right-click on your SD graph > export outputs to bitmaps)
 
 ***
 ***
