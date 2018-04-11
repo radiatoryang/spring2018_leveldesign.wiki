@@ -24,6 +24,7 @@ HOMEWORK GOES BELOW HERE
      - there are built-in substances like Brick, Dirt, etc. in the Substance Designer "Library" tab
      - for Unity: you can publish the .SBSAR file to your /Assets/ folder
      - for Unreal: you need to get a separate Substance plugin... or you can export the textures manually (in Substance Designer > Explorer > right-click on your SD graph > export outputs to bitmaps)
+- the "Substance Academy" YouTube tutorials are really good btw: https://tutorials.allegorithmic.com/courses/538aff9f48cd9442b6001a528682ffc6/youtube-NzKtubDsC9o
 
 ***
 ***
