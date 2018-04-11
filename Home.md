@@ -22,7 +22,7 @@ HOMEWORK GOES BELOW HERE
 - modify / create at least 1 Substance for your level; **in Slack #homework_week11 upload 2 images, (a) 1 screenshot from Substance Designer and (b) 1 screenshot of your substance in UE4 / Unity**
      - remember: use Blend node, use Levels node!
      - there are built-in substances like Brick, Dirt, etc. in the Substance Designer "Library" tab
-     - for Unity: you can publish the .SBSAR file in your /Assets/ folder
+     - for Unity: you can publish the .SBSAR file to your /Assets/ folder
      - for Unreal: you need to get a separate Substance plugin... or you can export the textures manually (in Substance Designer > Explorer > right-click on your SD graph > export outputs to bitmaps)
 
 ***
