@@ -8,13 +8,14 @@ HOMEWORK GOES BELOW HERE
 - option A: artpass a 3D world in your capstone / thesis
 - option B: artpass your own level design midterm
 - option C: collaborate on someone else's final project
-- no matter what, each student must make 1 "hero prop" and 1 architectural model in Maya, with substantial detail and complexity; you must spend at least 2 hours on each asset; it's OK if it looks bad in the end, but if it looks like you spent only 15-30 minutes then you're getting a bad grade
+- no matter what, each student must make a few models for their project
 
 ***
 
 ## week 11 homework, due April 16
 
 - continue with your artpass, continue re-meshing and adding models
+     - you can use other peoples' 3D assets for your project (within reason)... good low poly stuff: https://poly.google.com/ ... all-purpose 3D stock: https://www.turbosquid.com/
 - read 3 articles on env texturing!
      - https://www.gametextures.com/the-anatomy-of-a-texture/
      - https://environmentart.wordpress.com/2016/06/13/texturing-values-for-environments-part-1/
