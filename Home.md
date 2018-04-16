@@ -12,6 +12,14 @@ HOMEWORK GOES BELOW HERE
 
 ***
 
+## week 12 homework, due April 22
+- continue art-passing your level (re-mesh with models from Maya or the internet, re-texture with Substance Designer or other textures, etc)
+- read "GDC 2018 Level Design Workshop: Invisible Intuition [...] How To Light A Level" ([slides](https://www.dropbox.com/s/u6rkr4yh5vcdzkb/GDC%202018%20Level%20Design%20Workshop%20-%20How%20To%20Light%20A%20Level%20-%20slides.pdf?dl=0)) ([slides with speaker notes](https://www.dropbox.com/s/rp93ii7qu9myn01/GDC%202018%20Level%20Design%20Workshop%20-%20How%20To%20Light%20A%20Level%20-%20speaker%20notes.pdf?dl=0))
+- perform a lighting pass on your level, according to the workflow suggested in the slides
+- **in Slack #homework_week12, upload 2 images:** (a) 1 overview screenshot of your entire level, with new lighting? (b) 1 screenshot of an area, with 2-3 sentences describing what each light source in that room is doing and why
+
+***
+
 ## week 11 homework, due April 16
 
 - continue with your artpass, continue re-meshing and adding models
