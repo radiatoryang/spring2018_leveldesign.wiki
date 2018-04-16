@@ -12,7 +12,8 @@ HOMEWORK GOES BELOW HERE
 
 ***
 
-## NEXT MONDAY (APRIL 23) we'll be joined by "videogame urbanism" students / researchers from RC12 Bartlett, University College London (info: http://www.youandpea.com/videogameurbanism/)... be prepared to talk to people, and don't embarrass me
+## NEXT MONDAY (APRIL 23) we'll be joined by "videogame urbanism" students / researchers from RC12 Bartlett, University College London 
+- info: http://www.youandpea.com/videogameurbanism/ ... be prepared to talk to people, and don't embarrass me
 
 ## week 12 homework, due April 23
 - continue art-passing your level (re-mesh with models from Maya or the internet, re-texture with Substance Designer or other textures, etc)
