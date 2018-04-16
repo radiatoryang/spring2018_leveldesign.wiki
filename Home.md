@@ -12,6 +12,8 @@ HOMEWORK GOES BELOW HERE
 
 ***
 
+## NEXT MONDAY (APRIL 23) we'll be joined by "videogame urbanism" students / researchers from RC12 Bartlett, University College London (info: http://www.youandpea.com/videogameurbanism/)... be prepared to talk to people, and don't embarrass me
+
 ## week 12 homework, due April 23
 - continue art-passing your level (re-mesh with models from Maya or the internet, re-texture with Substance Designer or other textures, etc)
 - read "GDC 2018 Level Design Workshop: Invisible Intuition [...] How To Light A Level" ([slides](https://www.dropbox.com/s/u6rkr4yh5vcdzkb/GDC%202018%20Level%20Design%20Workshop%20-%20How%20To%20Light%20A%20Level%20-%20slides.pdf?dl=0)) ([slides with speaker notes](https://www.dropbox.com/s/rp93ii7qu9myn01/GDC%202018%20Level%20Design%20Workshop%20-%20How%20To%20Light%20A%20Level%20-%20speaker%20notes.pdf?dl=0))
