@@ -12,7 +12,6 @@ HOMEWORK GOES BELOW HERE
 
 ***
 
-<!--
 ## NO CLASS, APRIL 25 (Wednesday)
 - turns out I have to fly to Berlin early so I can jury the festival... sorry!
 - I will send you lighting feedback via Slack based on what you submitted for #homework_week12
@@ -22,7 +21,6 @@ HOMEWORK GOES BELOW HERE
 - assemble some sort of environmental storytelling scene in your final project level, and take a screenshot and upload to #homework_week13... in class, we will all try to guess the "what happened there" / the "story" together!
 - continue iterating on models / texturing / lighting 
 - NEXT WEEK: playtest!
--->
 
 ***
 
