@@ -112,13 +112,6 @@ prototype and iterate a short 5-10 minute first person single player experience 
 
 ***
 
-<!--
-**create a project page on itch.io with:**
-- **2 paragraph itch page description:** (1) basic description of project, player experience goals, what the player does here; (2) summarize your iterations and design process, what did your playtesters say, what problems did you have and how did you fix it?
-- **1 layout drawing or level overview screenshot** with annotations (either draw or number/label/legend the critical path) and upload to itch page as a screenshot
-- cook/package your project into **Windows and Mac OSX builds** (don't forget to set a default map! see [Unreal manual instructions here](https://docs.unrealengine.com/latest/INT/Engine/Basics/Projects/Packaging/) ), then put the folder into a ZIP file and upload the ZIP file to your itch page
--->
-
 ### week 7, milestone 4: documentation of gameplay-complete graybox, midterm deliverable due March 12 @ 11:59 PM EST (Monday)
 **record a gameplay demo video of your level (5 minutes? 10 minutes max) with designer commentary**
 * designer commentary: record yourself talking about the level as you play it, give us a tour that helps us understand the level
