@@ -14,7 +14,7 @@ HOMEWORK GOES BELOW HERE
 
 # week 14 homework, due May 7 (process documentation) / due May 14 (video documentation)
 - May 2: playtest
-- May 7: last official day of class
+- May 7: playtest, check-in / work time, last official day of class
 - May 9: last last day of class, presentation day (3-5 minutes, casual) + PROCESS DOCUMENTATION DUE BEFORE CLASS
      - make slides or webpage documenting your ENTIRE PROCESS for this project, and **upload to Slack #homework_week14 BEFORE CLASS**
      - what were the main player experience design goals? did your intent change? what was the purpose of this project, what skills did you want to develop?
