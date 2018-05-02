@@ -27,6 +27,8 @@ HOMEWORK GOES BELOW HERE
 
 ***
 
+<!--
+
 ## NO CLASS, APRIL 25 (Wednesday)
 - turns out I have to fly to Berlin early so I can jury the festival... sorry!
 - I will send you lighting feedback via Slack based on what you submitted for #homework_week12
@@ -201,3 +203,4 @@ prototype and iterate a short 5-10 minute first person single player experience 
      - try running it once, and see if your computer dies or not
      - we will start working in Unreal next week, bring your laptop from now on
 
+-->
