@@ -12,6 +12,21 @@ HOMEWORK GOES BELOW HERE
 
 ***
 
+# week 14 homework, due May 7
+- May 2: playtest
+- May 7: last official day of class
+- May 9: presentations (3-5 minutes, casual) + PROCESS DOCUMENTATION DUE BEFORE CLASS
+     - make slides or webpage documenting your ENTIRE PROCESS for this project, and **upload to Slack #homework_week14 BEFORE CLASS**
+     - tell us a story about your graybox > playtest > art pass > etc
+     - use WIP pictures from throughout development! (check Slack #homework channels)... show us what changed! what problems did you have? what decisions did you make? why?
+- May 14: VIDEO DOCUMENTATION DUE
+     - 3-5 minute narrated demo, talk about the development / design / gameplay as you play through your level
+     - do not go longer, because no employer or festival judge will want to watch it longer... if you feel like you need more time, then focus only on the most important / interesting parts
+     - upload to Slack #homework_final before the deadline (Monday, May 14, 11:59pm EST)
+     - TEST YOUR VIDEO!!!... if the link is broken or the YouTube permission is incorrect, etc, then I'm not going to chase you to fix it, I'm just going to give you an F grade for the final
+
+***
+
 ## NO CLASS, APRIL 25 (Wednesday)
 - turns out I have to fly to Berlin early so I can jury the festival... sorry!
 - I will send you lighting feedback via Slack based on what you submitted for #homework_week12
