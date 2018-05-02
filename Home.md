@@ -19,7 +19,7 @@ HOMEWORK GOES BELOW HERE
      - make slides or webpage documenting your ENTIRE PROCESS for this project, and **upload to Slack #homework_week14 BEFORE CLASS**
      - what were the main player experience design goals? did your intent change? what was the purpose of this project, what skills did you want to develop?
      - tell us a story about your graybox > playtest > art pass > etc. 
-     - use WIP pictures from throughout development! (check Slack #homework channels)... show us what changed! what problems did you have? what decisions did you make? why?
+     - use WIP pictures from throughout development! (in Slack, click "Channels" in sidebar > "Show: archived channels")... show us what changed! what problems did you have? what decisions did you make? why?
 - May 14: NO CLASS, BUT VIDEO DOCUMENTATION IS DUE
      - 3-7 minute narrated demo, talk about the development / design / gameplay as you play through your level
      - do not go longer, because no employer or festival judge will want to watch it longer... if you feel like you need more time, then focus only on the most important / interesting parts
