@@ -22,7 +22,7 @@ HOMEWORK GOES BELOW HERE
 - May 14: VIDEO DOCUMENTATION DUE
      - 3-7 minute narrated demo, talk about the development / design / gameplay as you play through your level
      - do not go longer, because no employer or festival judge will want to watch it longer... if you feel like you need more time, then focus only on the most important / interesting parts
-     - upload to Slack #homework_final before the deadline (Monday, May 14, 11:59pm EST)
+     - **upload to Slack #homework_final before the deadline (Monday, May 14, 11:59pm EST)**
      - TEST YOUR VIDEO!!!... if the link is broken or the YouTube permission is incorrect, etc, then I'm not going to chase you to fix it, I'm just going to give you an F grade for the final
 
 ***
