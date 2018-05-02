@@ -12,7 +12,7 @@ HOMEWORK GOES BELOW HERE
 
 ***
 
-# week 14 homework, due May 7
+# week 14 homework, due May 7 (process documentation) / due May 14 (video documentation)
 - May 2: playtest
 - May 7: last official day of class
 - May 9: presentations (3-5 minutes, casual) + PROCESS DOCUMENTATION DUE BEFORE CLASS
