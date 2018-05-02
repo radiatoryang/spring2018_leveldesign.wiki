@@ -15,12 +15,12 @@ HOMEWORK GOES BELOW HERE
 # week 14 homework, due May 7 (process documentation) / due May 14 (video documentation)
 - May 2: playtest
 - May 7: last official day of class
-- May 9: presentations (3-5 minutes, casual) + PROCESS DOCUMENTATION DUE BEFORE CLASS
+- May 9: last last day of class, presentation day (3-5 minutes, casual) + PROCESS DOCUMENTATION DUE BEFORE CLASS
      - make slides or webpage documenting your ENTIRE PROCESS for this project, and **upload to Slack #homework_week14 BEFORE CLASS**
      - what were the main player experience design goals? did your intent change? what was the purpose of this project, what skills did you want to develop?
      - tell us a story about your graybox > playtest > art pass > etc. 
      - use WIP pictures from throughout development! (check Slack #homework channels)... show us what changed! what problems did you have? what decisions did you make? why?
-- May 14: VIDEO DOCUMENTATION DUE
+- May 14: NO CLASS, BUT VIDEO DOCUMENTATION IS DUE
      - 3-7 minute narrated demo, talk about the development / design / gameplay as you play through your level
      - do not go longer, because no employer or festival judge will want to watch it longer... if you feel like you need more time, then focus only on the most important / interesting parts
      - **upload to Slack #homework_final before the deadline (Monday, May 14, 11:59pm EST)**
